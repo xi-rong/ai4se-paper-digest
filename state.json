@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "revision": 153,
+  "revision": 154,
   "papers": {
     "arxiv:2407.01489": {
       "id": "arxiv:2407.01489",
@@ -201282,5 +201282,9 @@
       "at": "2026-11-03T08:40:24.403898+00:00",
       "read_sha": "de97ddfc44fa3678f474e12df4c2da0e4c02a1f2"
     }
+  },
+  "arxiv_collection_lease": {
+    "owner": "2291b313cad9425280eb8d1f0ad7de6c",
+    "until": "2026-11-29T01:33:47.617681+00:00"
   }
 }
